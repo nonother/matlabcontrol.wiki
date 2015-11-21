@@ -5,7 +5,7 @@ Version 4 adds many feature requests including reconnecting to a previously cont
 
 ## Getting Started
 The basic usage pattern with matlabcontrol is to create a factory, and then to create a proxy. The proxy is used to communicate with MATLAB. 
-```
+```java
 MatlabProxyFactory factory = new MatlabProxyFactory();
 MatlabProxy proxy = factory.getProxy();
 ...
