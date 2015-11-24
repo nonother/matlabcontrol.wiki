@@ -24,4 +24,4 @@ If you encounter a bug, please file it with as much information as you have.
 
 ## Compatibility
 
-This API relies upon the Java MATLAB Interface distributed with all recent copies of MATLAB. This interface is entirely undocumented and there is no guarantee matlabcontrol will work with all versions of MATLAB and operating systems. Efforts are made to ensure compatibility with MATLAB R2007b and greater, see [here](https://github.com/nonother/matlabcontrol/wiki/Compatability) for specifics. 
+This API relies upon the [Java MATLAB Interface](https://github.com/nonother/matlabcontrol/wiki/JMI) distributed with all recent copies of MATLAB. This interface is entirely undocumented and there is no guarantee matlabcontrol will work with all versions of MATLAB and operating systems. Efforts are made to ensure compatibility with MATLAB R2007b and greater, see [here](https://github.com/nonother/matlabcontrol/wiki/Compatability) for specifics. 
