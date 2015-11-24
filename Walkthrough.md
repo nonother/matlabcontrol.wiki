@@ -12,7 +12,7 @@ If you wish to use matlabcontrol from outside MATLAB, run the demo however you w
 
 If you wish to use matlabcontrol from inside MATLAB, add the matlabcontrol demo to MATLAB's classpath. You are strongly encouraged to add it using [javaaddpath](http://www.mathworks.com/help/matlab/ref/javaaddpath.html) because the demo includes all of the code in the matlabcontrol library, and problems can arise if they are both added. Once added, in MATLAB enter `matlabcontroldemo`. The demo should appear momentarily. Click 'Connect' - it should connect almost instantly. 
 
-If the demo has successfully connected to MATLAB then matlabcontrol is compatible with your setup! It would be greatly appreciated if you left a comment indicating that your setup is compatible; you may either leave a comment on this page or on the Compatibility page. 
+If the demo has successfully connected to MATLAB then matlabcontrol is compatible with your setup! See the [Compatibility page](https://github.com/nonother/matlabcontrol/wiki/Compatability) for more details.
 
 The demo is an interactive demonstration of the core methods of matlabcontrol. By default the selected method in the drop down list is eval. Keeping that selection, type `disp('hello world')` in the text box labeled command and then press the 'Invoke' button. MATLAB's Command Window should now show 'hello world' in it. Congratulations, you have just controlled MATLAB from Java! 
 
