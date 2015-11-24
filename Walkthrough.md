@@ -242,4 +242,8 @@ proxy.feval("+", "a", "b");
 Instead what will occur is that a and b will be converted to MATLAB char values which have corresponding numeric values, and so MATLAB will compute 195 as the result. 
 
 ## Exceptions
-So far we've been ignoring `MatlabConnectionException`s and `MatlabInvocationException`s. If a `MatlabConnectionException` occurs when running outside MATLAB it can often be avoided by configuring the `MatlabProxyFactory` to use non-default settings. If running inside MATLAB then there is nothing that can be done, the underlying Java MATLAB Interface in your version of MATLAB is not compatible with matlabcontrol. `MatlabInvocationException`s arise for a variety of reasons that prevent the interaction successfully occurring in MATLAB. The javadocs for `MatlabProxy` contain a detailed explanation of the conditions under which an exception will occur.
+So far we've been ignoring `MatlabConnectionException`s and `MatlabInvocationException`s.
+
+If a `MatlabConnectionException` occurs when running outside MATLAB it can often be avoided by configuring the `MatlabProxyFactory` to use non-default settings. If running inside MATLAB then there is nothing that can be done, the underlying Java MATLAB Interface in your version of MATLAB is not compatible with matlabcontrol.
+
+`MatlabInvocationException`s arise for a variety of reasons that prevent the interaction successfully occurring in MATLAB. The javadocs for `MatlabProxy` contain a detailed explanation of the conditions under which an exception will occur.
