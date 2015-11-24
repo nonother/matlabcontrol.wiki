@@ -7,18 +7,18 @@ Inside MATLAB:
 |               | R2015b | R2015a | R2014b | R2014a | R2013b | R2013a | R2012b | R2012a | R2011b | R2011a | R2010b | R2010a | R2009b | R2009a | R2008b | R2008a | R2007b |
 | ------------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | OS X 10.11    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.10    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.9     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.8     | N/A    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
+| OS X 10.10    | ?      | ?      | Yes    | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
+| OS X 10.9     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
+| OS X 10.8     | N/A    | N/A    | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | OS X 10.7     | N/A    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | OS X 10.6     | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | ?      | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | ?      | ?      |
 | OS X 10.5     | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | Yes    | ?      | Yes    | No†    | No†    | No†    | No†    |
 | Windows 10    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | Windows 8.1   | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| Windows 8     | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
+| Windows 8     | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | Windows 7     | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | Yes    | Yes    | Yes    | Yes    | Yes    | Yes    | ?      | ?      | Yes    | Yes    |
 | Windows Vista | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      |
-| Windows XP    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | Yes    | Yes    |
+| Windows XP    | N/A    | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | Yes    | Yes    |
 
 
 Outside MATLAB: 
@@ -26,7 +26,7 @@ Outside MATLAB:
 |               | R2015b | R2015a | R2014b | R2014a | R2013b | R2013a | R2012b | R2012a | R2011b | R2011a | R2010b | R2010a | R2009b | R2009a | R2008b | R2008a | R2007b |
 |-------------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | OS X 10.11    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.10    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
+| OS X 10.10    | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | OS X 10.9     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | OS X 10.8     | N/A    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | OS X 10.7     | N/A    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
@@ -51,5 +51,10 @@ Due to the large diversity of Linux distributions, Linux is not included in the 
 - Debian 6 & R2010b 
 - Ubuntu 10.04 & R2010b 
 - Ubuntu 11.04 & R2011b 
+- Ubuntu 12.04 & R2011a
+- Ubuntu 13.04 & R2013a
+- Ubuntu 13.04 & R2013b
+- Ubuntu 14.04 & R2014a
+- Ubuntu 14.10 & R2014a
 
 If when matlabcontrol launches MATLAB, MATLAB displays the error `??? Undefined variable "matlabcontrol" or class "matlabcontrol.MatlabConnector.connectFromMatlab"` this is most likely because your version of MATLAB is using a Java Virtual Machine (JVM) that is too old to be compatible with matlabcontrol. matlabcontrol v4 makes use of Java 6, which is Java Class Version 50. To check which Java Class Version your MATLAB JVM supports, in MATLAB enter `java.lang.System.getProperty('java.class.version')`. If it is less than 50, matlabcontrol is not compatible with your version of MATLAB.
