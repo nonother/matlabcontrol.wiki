@@ -13,15 +13,15 @@ MatlabProxy proxy = factory.getProxy();
 ...
 proxy.disconnect();
 ```
-To find out how to use the proxy, start reading the walkthrough. 
+To find out how to use the proxy, start reading the [walkthrough](https://github.com/nonother/matlabcontrol/wiki/Walkthrough). 
 
-Walkthrough - Explains how to use matlabcontrol. 
+[Walkthrough](https://github.com/nonother/matlabcontrol/wiki/Walkthrough) - Explains how to use matlabcontrol. 
 javadocs - Full javadoc documentation of matlabcontrol. 
-FAQ - Frequently (and some infrequently) asked questions about matlabcontrol. 
+[FAQ](https://github.com/nonother/matlabcontrol/wiki/FAQ) - Frequently (and some infrequently) asked questions about matlabcontrol. 
 
 ## Bugs
 If you encounter a bug, please file it with as much information as you have. 
 
 ## Compatibility
 
-This API relies upon the Java MATLAB Interface distributed with all recent copies of MATLAB. This interface is entirely undocumented and there is no guarantee matlabcontrol will work with all versions of MATLAB and operating systems. Efforts are made to ensure compatibility with MATLAB R2007b and greater, see here for specifics. 
+This API relies upon the Java MATLAB Interface distributed with all recent copies of MATLAB. This interface is entirely undocumented and there is no guarantee matlabcontrol will work with all versions of MATLAB and operating systems. Efforts are made to ensure compatibility with MATLAB R2007b and greater, see [here](https://github.com/nonother/matlabcontrol/wiki/Compatability) for specifics. 
