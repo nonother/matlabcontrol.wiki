@@ -9,16 +9,16 @@ Inside MATLAB:
 | OS X 10.11    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | OS X 10.10    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | OS X 10.9     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.8     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.7     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.6     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.5     | ?      | ?      | ?      | ?      | ?      | ?      | N/A    | N/A    | N/A    | N/A    | Yes    | ?      | Yes    | No†    | No†    | No†    | No†    |
+| OS X 10.8     | N/A    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
+| OS X 10.7     | N/A    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
+| OS X 10.6     | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | ?      | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | ?      | ?      |
+| OS X 10.5     | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | Yes    | ?      | Yes    | No†    | No†    | No†    | No†    |
 | Windows 10    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | Windows 8.1   | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | Windows 8     | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | Windows 7     | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | Yes    | Yes    | Yes    | Yes    | Yes    | Yes    | ?      | ?      | Yes    | Yes    |
-| Windows Vista | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      |
-| Windows XP    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | Yes    | Yes    |
+| Windows Vista | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      |
+| Windows XP    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | Yes    | Yes    |
 
 
 Outside MATLAB: 
@@ -28,16 +28,16 @@ Outside MATLAB:
 | OS X 10.11    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | OS X 10.10    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | OS X 10.9     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.8     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.7     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.6     | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | ?      | ?      |
-| OS X 10.5     | ?      | ?      | ?      | ?      | ?      | ?      | N/A    | N/A    | N/A    | N/A    | Yes    | ?      | Yes    | No†    | No†    | No†    | No†    | 
+| OS X 10.8     | N/A    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
+| OS X 10.7     | N/A    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
+| OS X 10.6     | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | ?      | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | ?      | ?      |
+| OS X 10.5     | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | N/A    | Yes    | ?      | Yes    | No†    | No†    | No†    | No†    | 
 | Windows 10    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |
 | Windows 8.1   | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | 
 | Windows 8     | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      |  
 | Windows 7     | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | Yes    | Yes    | Yes    | Yes    | Yes    | Yes    | ?      | ?      | Yes    | Yes    | 
-| Windows Vista | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      |
-| Windows XP    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | Yes    | Yes    | 
+| Windows Vista | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | ?      | ?      | ?      | ?      | ?      | ?      |
+| Windows XP    | N/A    | ?      | ?      | ?      | ?      | ?      | ?      | ?      | Yes    | Yes    | Yes    | Yes    | ?      | ?      | ?      | Yes    | Yes    | 
 
 Versions of MATLAB prior to R2007b [do not make use of Java 6](http://www.mathworks.com/support/solutions/en/data/1-1812J/) and are therefore incompatible with matlabcontrol. 
 
