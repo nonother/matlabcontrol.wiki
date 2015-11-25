@@ -15,9 +15,9 @@ proxy.disconnect();
 ```
 To find out how to use the proxy, start reading the [walkthrough](https://github.com/nonother/matlabcontrol/wiki/Walkthrough). 
 
-[Walkthrough](https://github.com/nonother/matlabcontrol/wiki/Walkthrough) - Explains how to use matlabcontrol. 
-javadocs - Full javadoc documentation of matlabcontrol. 
-[FAQ](https://github.com/nonother/matlabcontrol/wiki/FAQ) - Frequently (and some infrequently) asked questions about matlabcontrol. 
+- [Walkthrough](https://github.com/nonother/matlabcontrol/wiki/Walkthrough) - Explains how to use matlabcontrol. 
+- javadocs - Full javadoc documentation of matlabcontrol. 
+- [FAQ](https://github.com/nonother/matlabcontrol/wiki/FAQ) - Frequently (and some infrequently) asked questions about matlabcontrol. 
 
 ## Bugs
 If you encounter a bug, please file it with as much information as you have. 
